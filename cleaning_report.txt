@@ -1,0 +1,30 @@
+======================================================================
+DATA CLEANING REPORT
+======================================================================
+
+Generated: 2025-10-16 16:04:54
+
+DATASET OVERVIEW
+--------------------------------------------------
+Original rows: 1004
+Cleaned rows: 12
+Rows removed: 992
+Retention rate: 1.20%
+
+MISSING VALUES
+--------------------------------------------------
+Before: 776 missing values
+After: 24 missing values
+
+DUPLICATES
+--------------------------------------------------
+Before: 0 duplicate rows
+After: 0 duplicate rows
+
+DATA QUALITY METRICS
+--------------------------------------------------
+Completeness: 77.78%
+Uniqueness: 100.00%
+Validity: 100.00%
+Consistency: 100.00%
+Overall Quality Score: 94.44%
